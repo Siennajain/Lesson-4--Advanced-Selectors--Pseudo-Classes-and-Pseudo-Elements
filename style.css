@@ -1,0 +1,32 @@
+body{
+    background-color:black;
+    color:white;
+}
+ul>li::before{
+    content:"🚀 ";
+}
+a::after{
+    content:" 👽";
+}
+a{
+    color:whitesmoke;
+    text-decoration: none;
+}
+p::first-letter{
+    font-size:200%;
+    color:darkturquoise;
+}
+ul li:nth-child(3){
+    color:darkturquoise;
+    background-color:dimgray;
+}
+p:not(ul+p){
+    text-decoration:dotted underline;
+}
+a[href="https://www.google.com"]{
+    text-decoration:dashed overline;
+}
+a:hover {
+    color: darkturquoise;
+    text-decoration: dashed underline;
+}
